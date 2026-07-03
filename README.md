@@ -1,3 +1,4 @@
+```markdown
 # Scribe Verification via Co-Tuplet Deep Metric Learning
 
 Official repository for the research thesis: **"Scribe Verification in Chinese Manuscripts: From Siamese Baselines to Co-Tuplet Vision Transformers."**
@@ -27,22 +28,34 @@ ScribeVerification_Tuplet/
 ├── CITATIONS.bib        # BibTeX references for academic attribution
 └── README.md
 
-🚀 Training
-To train the model, execute the train.py script. The training pipeline supports Siamese, Triplet, and Co-Tuplet paradigms.
+```
 
-Bash
+## 🚀 Training
 
+To train the model, execute the `train.py` script. The training pipeline supports Siamese, Triplet, and Co-Tuplet paradigms.
 
+```bash
 python train.py --backbone vit --loss cotuplet --batch_size 32 --epochs 30
-🔍 Evaluation
-To evaluate a trained model, use the evaluate.py script. This pipeline outputs AUC, Accuracy, FAR, FRR, and calibrates uncertainty via conformal prediction.
 
-Bash
+```
 
+## 🔍 Evaluation
 
+To evaluate a trained model, use the `evaluate.py` script. This pipeline outputs AUC, Accuracy, FAR, FRR, and calibrates uncertainty via conformal prediction.
+
+```bash
 python evaluate.py --model_path checkpoints/best_model.pth --config configs/eval_config.yaml
-📝 Citation
-If you use this framework in your research, please cite the primary thesis and the foundational works included in CITATIONS.bib.
 
-⚖️ License
+```
+
+## 📝 Citation
+
+If you use this framework in your research, please cite the primary thesis and the foundational works included in `CITATIONS.bib`.
+
+## ⚖️ License
+
 This project is intended for academic research purposes. Please ensure appropriate attribution when utilizing this framework.
+
+```
+
+```
