@@ -1,4 +1,3 @@
-```markdown
 # Scribe Verification via Co-Tuplet Deep Metric Learning
 
 Official repository for the research thesis: **"Scribe Verification in Chinese Manuscripts: From Siamese Baselines to Co-Tuplet Vision Transformers."**
