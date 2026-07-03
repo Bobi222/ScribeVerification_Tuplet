@@ -24,4 +24,5 @@ count_images.py
 roc_auc_ci.py
 *_outputs/
 evaluate_tuplet.py
- 
+*siamese*
+*triplet*
