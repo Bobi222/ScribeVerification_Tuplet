@@ -1,0 +1,3 @@
+1) python .\scripts\make_calib_pairs_disjoint.py --train_root .\data\train --test_pairs_csv .\data\test_pairs.csv --out .\data\calib_pairs_disjoint.csv                                                                                                                                                     
+
+2) python .\evaluate_triplet_perclass_full.py --model_module src.models.mobilenetv3_plus_siamese_exact_triplet --embedding_dim 10 --checkpoints_dir .\checkpoints --data_root .\data\test --pairs_csv .\data\test_pairs.csv --calib_root .\data\train --calib_pairs_csv .\data\calib_pairs_disjoint.csv --epsilon 0.05 --out_dir .\eval_outputs
